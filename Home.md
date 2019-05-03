@@ -119,3 +119,23 @@ Advantages
 => Focused for Remotewebapplication (ie) Terminal webapplication
 => focused for userfriendly remotewebapplication used with J$wallet and saves time and cost.
 
+ABOUT  JDOLLAR(J$)  with  MobileApplications
+=========================================
+
+JDollar(J$)  invented  in   feb 2015  at
+
+Googlecode  is  focused   for  MobileWebapplication
+
+now   such  feature is updated  at  JAVA8(OAKJAVA8) programming
+
+language. So  Mobilewebapplication  is  first
+
+invented  by  wilmix jemin j at  JDollar(J$)  
+
+p.l  at  feb 2015.
+
+   Kindly  see  google  code
+
+for  more  details kindly see:
+
+https://code.google.com/archive/p/jdollarpart2/
