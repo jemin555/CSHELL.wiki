@@ -6,9 +6,10 @@ JDollar(CSHELL)
 
 ==================
 
-Definition: "JDOLLAR(J$)(CSHELL) is an interactive , System programming, OOPS, Multipurpose, Advanced Technology focused on J$wallet cloudcomputing, web and GUI development".
+Definition: "JDOLLAR(J$)(CSHELL) is an interactive , System programming, OOPS, Multipurpose, Advanced Technology focused on J$wallet cloudcomputing, webapplication,RemoteWebapplication, and GUI development".
 
 Define JDollar:
+================
 
 Definition: "JDOLLAR(J$) is an interactive , System
 
@@ -35,7 +36,7 @@ JDollar is also used in software development, J$WALLET cloud computing , and mob
 ABOUT JDOLLAR(J$) Advantages:
 
 
-   => It is mainly used in OS DESIGN, Cloud Computing, Enterprise, Compilers design,AI, mobility,etc.
+   => It is mainly used in OS DESIGN, Cloud Computing, Enterprise, Compilers design,AI, mobility,Deeplearning,etc.
 
       =>   It is used to develop any OS or compiler with in 2 days or 1 day.
 
@@ -89,6 +90,7 @@ b) JDollarpart2 =>  J$p2  indicates  100 wide  framework
 and  J@ framework focused for Mathematical statistics and  Datascience in year  2017
 and  such  concept is  now  removed   and  updated  in  oakjava7(Java7.0)...
 and  now  only  mathematical  statistics concept  is  now found in j@  at  JDollarpart2..
+and  AJAVA  at  J$part2   is  focused at   year  2017  with  DeepLearning Concept..
 
 
 
@@ -123,7 +125,7 @@ e) Module-5 :  JDollarPackages
 Advantages
 ===========
 
-=> Focused for Remotewebapplication (ie) Terminal webapplication
+=> Focused for Advanced Remotewebapplication. 
 => focused for userfriendly remotewebapplication used with J$wallet and saves time and cost.
 
 ABOUT  JDOLLAR(J$)  with  MobileApplications
